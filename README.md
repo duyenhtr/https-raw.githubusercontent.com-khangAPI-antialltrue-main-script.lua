@@ -1,0 +1,1 @@
+# https-raw.githubusercontent.com-khangAPI-antialltrue-main-script.lua
